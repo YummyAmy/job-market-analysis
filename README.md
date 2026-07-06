@@ -25,6 +25,7 @@ some questions i wanted to understand:
 4. How can we combine multiple labor indicators into a single ranking system?
 
 #### 📂 data structure
+```
 ├── 📁 data/
 │   └── 📄 bls_job_market_data.csv
 ├── 📁 notebooks/
@@ -49,6 +50,7 @@ some questions i wanted to understand:
 ├── 📄 README.md
 ├── 📄 requirements.txt
 └── 📄 .gitignore
+```
 
 #### Visualizations
 
