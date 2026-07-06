@@ -1,74 +1,74 @@
-# job-market-analysis
-U.S. Job market analysis: Ranking cities by job growth, salaries, and employment trends
+# U.S. population-job-market-analysis
+Ranking U.S. cities by job growth, salaries, and employment trends.
+Live dashboard: https://yummyamy.github.io/job-market-analysis/
 
 #### **Overview**
-This project analyzes employment trends, salary distributions, and job market growth across major U.S. cities using real data from the **Bureau of Labor Statistics (BLS)**. 
+This project researches how U.S cities compare across key labor indicators like employment trends, salary distributions, and job market growth, using real data from the **U.S. Bureau of Labor Statistics (BLS)**. 
 
-It ranks cities based on a custom **Job Market Index (JMI)** score, normalizes salaries for cost-of-living adjustments, and visualizes insights through charts.
+I built a **composite Job Market Index (JMI)** that ranks cities based on a balanced view of opportunity, compensation, and growth, and built an interactive dashboard that interprets and compares labor market trends.
 
 #### Features
-- Real-world BLS Data - Extracted, cleaned, and analyzed without requiring an API key.
-- Custom JMI score - Weighted scoring method ranks cities based on employment, salaries, job openings, and growth.
-- Cost-of-living adjusted salaries - Provides a realistic comparison of purchasing power in different cities.
-- Correlation analysis - Examines relationships between job growth and median salaries.
-- Seaborn & Matplotlib visuals - formatted charts with proper labels and insights.
+It didn't start out as a visualization project, but as a contract and after that, I became more intrigued to make it a full analytics workflow.
+
+- Data extraction, cleaning, and analysis from BLS.
+- JMI score (Feature engineering): Weighted scoring method ranks cities based on employment, salaries, job openings, and growth.
+- Normalization using Min-Max scaling
+- Cost-of-living adjusted salaries: Provides a realistic comparison of purchasing power in different cities.
+- Correlation and trend analysis: Explores relationships between job growth and median salaries.
+- Storytelling with visual dashboard: https://yummyamy.github.io/job-market-analysis/
+
+#### Insights
+some questions i wanted to understand:
+1. which U.s cities offer the strongest job growth?
+2. where do salaries retain the most value after cost-of-living adjustment?
+3. Do high-growth cities also offer higher-pay? Hate to use the word "tradeoff" but that's what i was looking for here.
+4. How can we combine multiple labor indicators into a single ranking system?
 
 #### 📂 data structure
-```
 ├── 📁 data/
-│   └── 📄 bls_job_market_data.csv    # Cleaned dataset used for analysis
+│   └── 📄 bls_job_market_data.csv
 ├── 📁 notebooks/
-│   └── 📄 job_market_analysis.ipynb  # Jupyter notebook for data analysis and visualization
+│   └── 📄 job_market_analysis.ipynb
 ├── 📁 visualizations/
-│   ├── 📊 job_market_index.png       # Bar chart of job market index scores
-│   ├── 📊 job_growth_rate.png        # Job growth rate comparison
-│   ├── 📊 median_salary.png          # Median salary comparison
-│   ├── 📊 adjusted_salary.png        # Cost-of-living adjusted salary comparison
-│   ├── 📊 job_growth_vs_salary.png   # Scatter plot of job growth vs. salary
+│   ├── 📊 job_market_index.png 
+│   ├── 📊 job_growth_rate.png 
+│   ├── 📊 median_salary.png  
+│   ├── 📊 adjusted_salary.png 
+│   ├── 📊 job_growth_vs_salary.png
+│
+├── 📁 dashboard/                      #GitHub pages
+│   ├── 📄 index.html                 #Main dashboard entry point
+│   ├── 📄 style.css 
+│   ├── 📄 app.js 
+│   ├── 📄 data.json                  # (if used for frontend visualizations)
+│
 ├── 📁 app/
-│   ├── 📄 #app.py                     # Optional: Interactive web app for insights (Dash/Streamlit)
+│   ├── 📄 #app.py                     # Optional interactive web app (just updated)
 │   └── 📁 static/
-│       └── 🎨 style.css              # Optional: Custom CSS styling
-├── 📄 README.md                      # Project documentation
-└── 📄 requirements.txt               # Python dependencies
-```
+│       └── style.css 
+├── 📄 README.md
+├── 📄 requirements.txt
+└── 📄 .gitignore
 
-#### 📊 Visualizations
+#### Visualizations
 
 - Job market index Score - Ranking of cities based on multiple employment factors.
 - Job growth rate comparison - Identifies fast-growing job markets.
 - Median salary estimate by City - Shows income disparities across locations.
 - Adjusted salary comparison - Evaluates salary differences after accounting for cost-of-living.
-- Job growth vs. Salary scatter plot - Identifies trends in job market expansion vs. compensation.
+- Job growth vs. salary relationship analysis
 
-#### Pre-processing/analysis
-1.	Data collection: Downloaded BLS job market data for multiple U.S. cities.
-2.	Data cleaning & processing: Filtered key employment factors (salaries, job growth, employment levels).
-3.	Normalization & scoring: Used Min-Max scaling and weighted scores to compute the Job Market Index (JMI).
-4.	Cost-of-living: Adjusted salaries based on estimated city cost-of-living indexes.
-5.	Data visualization: Created detailed Seaborn & Matplotlib charts to present insights.
-6.	Data structuring: Organized files into **data**, **notebooks**, **visualizations**, and **app directories** for clear maintainability.
+#### Setup instructions to run locally
 
-#### Requirements
-To run the analysis, install the dependencies:
-pip install -r requirements.txt
-
-#### Instructions
-
-1.	Clone the repository:
+Clone the repository, navigate to project directory, install dependencies, and run jupyter notebook to analyze your data:
 ```
 git clone https://github.com/yourusername/job-market-analysis.git
-```
-2.	Navigate to the project directory:
-```
-cd job-market-analysis
-```
-3.	Run the Jupyter notebook to analyze data:
-```
+cd job-market-analysis 
+pip install -r requirements.txt
 jupyter notebook notebooks/job_market_analysis.ipynb
 ```
 
 ### Conclusion
-This project provides valuable insights into the **U.S. job market**, demonstrating **data analysis**, **visualization**, and **economic interpretation** skills. 
+This project demonstrates how labor statistics can become am interpretable ranking system that combines economics, data science, and visualization into a single decision tool.
 
-It also showcases expertise in **real-world data analytics**.
+It also showcases skills in data wrangling, analytical modeling, feature engineering, insights, communication and light weight web deployment.
