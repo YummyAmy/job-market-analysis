@@ -37,14 +37,14 @@ some questions i wanted to understand:
 │   ├── 📊 adjusted_salary.png 
 │   ├── 📊 job_growth_vs_salary.png
 │
-├── 📁 dashboard/                      #GitHub pages
-│   ├── 📄 index.html                 #Main dashboard entry point
+├── 📁 dashboard/       #GitHub pages
+│   ├── 📄 index.html                
 │   ├── 📄 style.css 
 │   ├── 📄 app.js 
-│   ├── 📄 data.json                  # (if used for frontend visualizations)
+│   ├── 📄 data.json                
 │
 ├── 📁 app/
-│   ├── 📄 #app.py                     # Optional interactive web app (just updated)
+│   ├── 📄 #app.py                     
 │   └── 📁 static/
 │       └── style.css 
 ├── 📄 README.md
